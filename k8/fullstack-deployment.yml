@@ -71,7 +71,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: hemachand0425/grocery-backend:latest  # <-- change this
+          image: hemachand0425/grocery-kubernetes-backend:latest  # <-- change this
           ports:
             - containerPort: 2000
 ---
@@ -110,7 +110,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: hemachand0425/grocery-frontend:latest  # <-- change this
+          image: hemachand0425/grocery-kubernetes-frontend:latest  # <-- change this
           ports:
             - containerPort: 80
 ---
